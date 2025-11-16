@@ -1,0 +1,27 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen layout for the app */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  overflow-x: hidden;
+}
+
+/* Make the body center content globally */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Remove dark theme applied by Vite’s default preview */
+:root {
+  color-scheme: light;
+}
