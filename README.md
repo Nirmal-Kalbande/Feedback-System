@@ -34,11 +34,6 @@ npm install
 npm run dev
 
 
-Then open browser →
-➡ http://localhost:5173
-
-(Ensure backend is running on port 5000)
-
 📌 Conclusion
 
 This system makes collecting and managing student feedback simpler, faster, and more accurate. It reduces paper-based feedback and enhances decision-making for faculty.
